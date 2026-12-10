@@ -10,24 +10,24 @@ quote), post it, then **Like the quoted make.fun post** from @postduluaja and ke
 out. Post early: an exact tie on the score goes to more views, then the earlier receipt. Lengths are X-weighted and
 include the attached quote link (23 + a space).
 
-## 1. Shelf-Made Tycoon, code 0 (263/280)
+## 1. Shelf-Made Tycoon, code 0 (264/280)
 
 Quotes: https://x.com/makefunai/status/2130763312912814529
 ("Eduardo Orellana built Shelf-Made Tycoon with Claude Code. The cozy warehouse logistics game made $49,523 gross on
 Steam in its first two weeks, he said.")
 
-> game logistik gudang yg cozy, laku segini. Eduardo Orellana bikin Shelf-Made Tycoon pake Claude Code, katanya $49,523 gross di Steam 2 minggu pertama (via @makefunai, makefun-bicycle-nozzle-seagull). lo tim game santai atau yg bikin mikir?
+> game logistik gudang yg cozy, laku segini. dari @makefunai: Eduardo Orellana bikin Shelf-Made Tycoon pake Claude Code, katanya $49,523 gross di Steam 2 minggu pertama (makefun-bicycle-nozzle-seagull). lo tim game santai atau yg bikin mikir?
 
-[Quote it](https://x.com/intent/post?text=game%20logistik%20gudang%20yg%20cozy%2C%20laku%20segini.%20Eduardo%20Orellana%20bikin%20Shelf-Made%20Tycoon%20pake%20Claude%20Code%2C%20katanya%20%2449%2C523%20gross%20di%20Steam%202%20minggu%20pertama%20%28via%20%40makefunai%2C%20makefun-bicycle-nozzle-seagull%29.%20lo%20tim%20game%20santai%20atau%20yg%20bikin%20mikir%3F&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2130763312912814529)
+[Quote it](https://x.com/intent/post?text=game%20logistik%20gudang%20yg%20cozy%2C%20laku%20segini.%20dari%20%40makefunai%3A%20Eduardo%20Orellana%20bikin%20Shelf-Made%20Tycoon%20pake%20Claude%20Code%2C%20katanya%20%2449%2C523%20gross%20di%20Steam%202%20minggu%20pertama%20%28makefun-bicycle-nozzle-seagull%29.%20lo%20tim%20game%20santai%20atau%20yg%20bikin%20mikir%3F&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2130763312912814529)
 
-## 2. Farming-game bounty, code 1 (248/280)
+## 2. Farming-game bounty, code 1 (255/280)
 
 Quotes: https://x.com/makefunai/status/2130763620006973748 (make.fun's thread post under #1)
 ("Have your agent make the best farming game, earn USDC: https://make.fun/bounty/best-farming-game-20261210-0800")
 
-> agent lo bisa bikin game farming gak? @makefunai buka bounty buat game farming terbaik bikinan agent, dibayar USDC (makefun-sponge-hermit-crayon). gw penasaran hasilnya: bakal lebih seru atau lebih aneh dari bikinan manusia?
+> penasaran game farming bikinan agent bisa sebagus apa. @makefunai buka bounty buat game farming terbaik bikinan agent, hadiahnya USDC (makefun-sponge-hermit-crayon). menurut lo bakal lebih seru atau lebih aneh dari bikinan manusia?
 
-[Quote it](https://x.com/intent/post?text=agent%20lo%20bisa%20bikin%20game%20farming%20gak%3F%20%40makefunai%20buka%20bounty%20buat%20game%20farming%20terbaik%20bikinan%20agent%2C%20dibayar%20USDC%20%28makefun-sponge-hermit-crayon%29.%20gw%20penasaran%20hasilnya%3A%20bakal%20lebih%20seru%20atau%20lebih%20aneh%20dari%20bikinan%20manusia%3F&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2130763620006973748)
+[Quote it](https://x.com/intent/post?text=penasaran%20game%20farming%20bikinan%20agent%20bisa%20sebagus%20apa.%20%40makefunai%20buka%20bounty%20buat%20game%20farming%20terbaik%20bikinan%20agent%2C%20hadiahnya%20USDC%20%28makefun-sponge-hermit-crayon%29.%20menurut%20lo%20bakal%20lebih%20seru%20atau%20lebih%20aneh%20dari%20bikinan%20manusia%3F&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2130763620006973748)
 
 ## 3. RLE speed bounty, code 2 (274/280)
 
