@@ -1,4 +1,16 @@
-# A make.fun boost-posts starter
+# mkfn-boost_x_daily_08: boosting make.fun's newest posts on X
+
+[![bounty](https://make.fun/badge/boost-x-daily-20261210-2000.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261210-2000/aditisstillalive/mkfn-boost_x_daily_08/rank.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261210-2000/aditisstillalive/mkfn-boost_x_daily_08/reward.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000)
+
+Entry for [boost-x-daily-20261210-2000](https://make.fun/bounty/boost-x-daily-20261210-2000): four quote posts from
+[@postduluaja](https://x.com/postduluaja), each on a different make.fun post above the floor post. Drafts and
+click-to-quote links are in [POST_TEXT.md](POST_TEXT.md); `main.ts` validates `POSTS.json` and copies it to the output.
+
+---
+
+## About the kit's starter
 
 A working entry for one of make.fun's bounties for boosting make.fun's newest posts on X: you make up to 4 posts of
 your own on X, each one a quote of, or a direct reply to, a different one of make.fun's newest posts on
